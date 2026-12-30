@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnicería y Cremería El Corte | Servicio a Domicilio</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" type="image/png" href="logodecarniceríachapala.png">
+</head>
+<body>
+
+    <header class="hero">
+        <span class="badge">Cortes Frescos • Cremería • Frutas y Verduras</span>
+        <h1>Carnicería & Cremería Chapala</h1>
+        <p>Pide por kilo o paquete y recíbelo hoy mismo en la puerta de tu casa.</p>
+    
+    <nav class="navbar">
+        <div class="logo">
+    <img src="logodecarniceríachapala.png" alt="Logo Carnicería Chapala" class="logo-img">
+        </div>
+    </nav>
+    
+    </header>
+
+    <nav class="filtros">
+        <button class="tab activo" data-cat="Todos">Todo</button>
+        <button class="tab" data-cat="Carnicería">🥩 Carnicería</button>
+        <button class="tab" data-cat="Cremería">🧀 Cremería</button>
+        <button class="tab" data-cat="Frutería">🥑 Frutería</button>
+    </nav>
+
+    <main class="contenedor">
+        <div id="grid-productos" class="grid-productos"></div>
+    </main>
+
+    <footer id="ubicacion" class="footer">
+        <h3>Horarios y Ubicación</h3>
+        <p>Lunes a viernes: 6:30 AM – 7:00 PM | Sábados: 6:30 AM – 3:00 PM | Domingos: Cerrado</p>
+        <p>Villapene, 27375 Cospeito, Lugo, España</p>
+        <a href="https://maps.app.goo.gl/MoVcysXfxrc4o3Ti7" target="_blank" class="btn-secundario">Abrir en Google Maps</a>
+    </footer>
+
+    <div id="barra-carrito" class="barra-carrito oculto">
+        <div>
+            <strong id="resumen-items">0 artículos</strong>
+            <span id="resumen-total">Subtotal: $0 MXN</span>
+        </div>
+        <button id="btn-abrir-checkout" class="btn-continuar">Continuar Pedido →</button>
+    </div>
+
+    <div id="modal-checkout" class="modal oculto">
+        <div class="modal-contenido">
+            <div class="modal-header">
+                <h2>Datos de Envío a Domicilio</h2>
+                <button id="btn-cerrar-modal" class="btn-cerrar">✕</button>
+            </div>
+
+            <div id="lista-resumen-modal" class="resumen-lista"></div>
+
+            <form id="form-envio" class="form-envio">
+                <input type="text" id="cliente-nombre" placeholder="Tu nombre completo" required>
+                <input type="text" id="cliente-direccion" placeholder="Calle, número y colonia" required>
+                <input type="text" id="cliente-referencias" placeholder="Referencias (ej. casa portón blanco)" required>
+
+                <label class="label-envio">Zona de entrega:</label>
+                <select id="zona-envio">
+                    <option value="0">Recoger en tienda ($0 MXN)</option>
+                    <option value="35" selected>Envío Local - Zona Centro ($35 MXN)</option>
+                    <option value="50">Envío Periferia ($50 MXN)</option>
+                </select>
+
+                <label class="label-envio">Método de pago al recibir:</label>
+                <select id="metodo-pago">
+                    <option value="Efectivo contra entrega">💵 Efectivo contra entrega</option>
+                    <option value="Transferencia bancaria">🏦 Transferencia bancaria</option>
+                    <option value="Terminal al recibir">💳 Terminal con tarjeta al recibir</option>
+                </select>
+
+                <div class="total-final" id="total-final-texto">Total a pagar: $35 MXN</div>
+
+                <div class="botones-pago">
+                    <button type="submit" class="btn-wa">📱 Confirmar Pedido por WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
